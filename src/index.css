@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-pixel: "Press Start 2P", cursive;
+  --font-mono: "VT323", monospace;
+
+  --color-accent-400: #c084fc;
+  --color-accent-500: #a855f7;
+  --color-accent-600: #9333ea;
+  --color-accent-900: #3b0764;
+
+  --color-mana-400: #22d3ee;
+  --color-mana-500: #06b6d4;
+  
+  /* Default AI Colors (Emerald) */
+  --color-ai-400: #34d399;
+  --color-ai-500: #10b981;
+  --color-ai-600: #059669;
+  --color-ai-900: #064e3b;
+}
+
+@layer base {
+  :root {
+    /* Stone/Earth tones for Minecraft feel */
+    --color-zinc-50: #f5f5f4;
+    --color-zinc-100: #e7e5e4;
+    --color-zinc-200: #d6d3d1;
+    --color-zinc-300: #a8a29e;
+    --color-zinc-400: #78716c;
+    --color-zinc-500: #57534e;
+    --color-zinc-600: #44403c;
+    --color-zinc-700: #292524;
+    --color-zinc-800: #1c1917;
+    --color-zinc-900: #0c0a09;
+    --color-zinc-950: #000000;
+  }
+
+  .theme-purple {
+    --color-ai-400: #c084fc;
+    --color-ai-500: #a855f7;
+    --color-ai-600: #9333ea;
+    --color-ai-900: #3b0764;
+  }
+
+  .theme-blue {
+    --color-ai-400: #60a5fa;
+    --color-ai-500: #3b82f6;
+    --color-ai-600: #2563eb;
+    --color-ai-900: #1e3a8a;
+  }
+
+  .theme-red {
+    --color-ai-400: #f87171;
+    --color-ai-500: #ef4444;
+    --color-ai-600: #dc2626;
+    --color-ai-900: #7f1d1d;
+  }
+
+  .nether {
+    --color-ai-400: #fca5a5;
+    --color-ai-500: #f87171;
+    --color-ai-600: #ef4444;
+    --color-ai-900: #450a0a;
+    --color-zinc-900: #2a0800;
+    --color-zinc-950: #1a0500;
+    --color-zinc-800: #3f0c00;
+    --color-zinc-700: #5c1400;
+  }
+
+  .end {
+    --color-ai-400: #fef08a;
+    --color-ai-500: #fde047;
+    --color-ai-600: #eab308;
+    --color-ai-900: #713f12;
+    --color-zinc-900: #170b2b;
+    --color-zinc-950: #0d051a;
+    --color-zinc-800: #2a154d;
+    --color-zinc-700: #3e1f70;
+  }
+
+  .forest {
+    --color-ai-400: #86efac;
+    --color-ai-500: #4ade80;
+    --color-ai-600: #22c55e;
+    --color-ai-900: #14532d;
+    --color-zinc-900: #061c0b;
+    --color-zinc-950: #020a04;
+    --color-zinc-800: #0d3615;
+    --color-zinc-700: #155221;
+  }
+
+  .desert {
+    --color-ai-400: #fde047;
+    --color-ai-500: #eab308;
+    --color-ai-600: #ca8a04;
+    --color-ai-900: #713f12;
+    --color-zinc-900: #292415;
+    --color-zinc-950: #17140b;
+    --color-zinc-800: #403821;
+    --color-zinc-700: #5c5130;
+  }
+
+  .ocean {
+    --color-ai-400: #67e8f9;
+    --color-ai-500: #06b6d4;
+    --color-ai-600: #0891b2;
+    --color-ai-900: #164e63;
+    --color-zinc-900: #081c24;
+    --color-zinc-950: #040e12;
+    --color-zinc-800: #0f3342;
+    --color-zinc-700: #164e63;
+  }
+
+  .light {
+    --color-zinc-50: #1c1917;
+    --color-zinc-100: #292524;
+    --color-zinc-200: #44403c;
+    --color-zinc-300: #57534e;
+    --color-zinc-400: #78716c;
+    --color-zinc-500: #a8a29e;
+    --color-zinc-600: #d6d3d1;
+    --color-zinc-700: #e7e5e4;
+    --color-zinc-800: #f5f5f4;
+    --color-zinc-900: #fafaf9;
+    --color-zinc-950: #ffffff;
+    --color-white: #000000;
+    --color-black: #ffffff;
+  }
+
+  body {
+    @apply bg-zinc-900 text-zinc-100 antialiased;
+    background-image: url('data:image/svg+xml,%3Csvg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"%3E%3Cpath d="M8 16c4.418 0 8-3.582 8-8s-3.582-8-8-8-8 3.582-8 8 3.582 8 8 8zm0-2c3.314 0 6-2.686 6-6s-2.686-6-6-6-6 2.686-6 6 2.686 6 6 6zm33.813-14.362c2.807 7.327-1.145 15.592-8.473 18.399-7.327 2.807-15.592-1.145-18.399-8.473-2.807-7.327 1.145-15.592 8.473-18.399 7.327-2.807 15.592 1.145 18.399 8.473zm-2.27 4.724c-1.503-3.925-5.917-5.887-9.841-4.384-3.924 1.503-5.887 5.917-4.384 9.842 1.503 3.925 5.917 5.887 9.842 4.384 3.925-1.503 5.887-5.917 4.384-9.842zM45.49 51.805c-5.036-5.036-13.201-5.036-18.237 0-5.036 5.036-5.036 13.201 0 18.237 5.036 5.036 13.201 5.036 18.237 0 5.036-5.036 5.036-13.201 0-18.237zm-1.697 1.697c4.099 4.099 4.099 10.745 0 14.844-4.099 4.099-10.745 4.099-14.844 0-4.099-4.099-4.099-10.745 0-14.844 4.099-4.099 10.745-4.099 14.844 0z" fill="%231c1917" fill-opacity="0.4" fill-rule="evenodd"/%3E%3C/svg%3E');
+  }
+}
+
+/* Minecraft Blocky UI Utilities */
+@layer utilities {
+  .mc-border {
+    @apply border-4 border-zinc-700 shadow-[inset_-4px_-4px_0_rgba(0,0,0,0.5),inset_4px_4px_0_rgba(255,255,255,0.1)];
+  }
+  .mc-button {
+    @apply bg-zinc-600 border-4 border-zinc-800 shadow-[inset_-4px_-4px_0_rgba(0,0,0,0.4),inset_4px_4px_0_rgba(255,255,255,0.2)] hover:bg-zinc-500 active:shadow-[inset_4px_4px_0_rgba(0,0,0,0.4),inset_-4px_-4px_0_rgba(255,255,255,0.2)] transition-all;
+  }
+  .mc-button-primary {
+    @apply bg-ai-600 border-4 border-ai-900 shadow-[inset_-4px_-4px_0_rgba(0,0,0,0.4),inset_4px_4px_0_rgba(255,255,255,0.3)] hover:bg-ai-500 active:shadow-[inset_4px_4px_0_rgba(0,0,0,0.4),inset_-4px_-4px_0_rgba(255,255,255,0.2)] text-white transition-all;
+  }
+  .mc-button-mana {
+    @apply bg-mana-500 border-4 border-cyan-900 shadow-[inset_-4px_-4px_0_rgba(0,0,0,0.4),inset_4px_4px_0_rgba(255,255,255,0.3)] hover:bg-mana-400 active:shadow-[inset_4px_4px_0_rgba(0,0,0,0.4),inset_-4px_-4px_0_rgba(255,255,255,0.2)] text-white transition-all;
+  }
+  .mc-panel {
+    @apply bg-zinc-800 border-4 border-zinc-950 shadow-[inset_-4px_-4px_0_rgba(0,0,0,0.5),inset_4px_4px_0_rgba(255,255,255,0.1)];
+  }
+}
+
+/* Markdown Styles */
+.prose {
+  @apply max-w-none;
+}
+
+.prose pre {
+  @apply bg-zinc-950 border-4 border-zinc-800 shadow-[inset_-4px_-4px_0_rgba(0,0,0,0.5),inset_4px_4px_0_rgba(255,255,255,0.1)] p-4 my-4 overflow-x-auto;
+}
+
+.prose code {
+  @apply font-mono text-ai-400 bg-ai-400/10 px-1.5 py-0.5 rounded-none text-sm;
+}
+
+.prose pre code {
+  @apply bg-transparent p-0 text-zinc-300;
+}
+
+.prose h1, .prose h2, .prose h3 {
+  @apply text-white font-pixel tracking-tight mt-6 mb-4 text-sm md:text-base leading-relaxed;
+}
+
+.prose p {
+  @apply mb-4 leading-relaxed text-zinc-300 font-sans;
+}
+
+.prose ul, .prose ol {
+  @apply mb-4 ml-6 space-y-2 font-sans;
+}
+
+.prose li {
+  @apply list-disc;
+}
+
+.prose strong {
+  @apply text-white font-bold;
+}
+
+.prose blockquote {
+  @apply border-l-4 border-ai-500/50 pl-4 italic text-zinc-400 my-4;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-zinc-900 border-l-4 border-zinc-950;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-zinc-600 border-4 border-zinc-800 shadow-[inset_-2px_-2px_0_rgba(0,0,0,0.4),inset_2px_2px_0_rgba(255,255,255,0.2)];
+}
